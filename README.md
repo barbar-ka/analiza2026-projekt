@@ -15,4 +15,8 @@ W projekcie używamy próbek z publikacji wskazanej przez DOI:
 ## Organizacja repozytorium
 - `README.md` – opis projektu, autorów, celu oraz materiałów źródłowych.
 - `dziennik.md` – bieżący dziennik prac, podsumowania kolejnych kroków.
-- Kolejne pliki i katalogi – skrypty, notatniki, konfiguracje oraz wyniki analiz.
+- `config/` – konfiguracja analizy; `samples.tsv` to lista próbek (SRR, GSM, warunek, głębokość).
+- `scripts/` – skrypty, numerowane w kolejności uruchamiania (np. `01_download_fastq.sh` pobiera dane z ENA).
+- `data/` – surowe odczyty (FASTQ), genom i adnotacja. **Nie wchodzi do repozytorium** (`.gitignore`).
+- `results/` – wyniki kolejnych etapów (QC, zliczenia, DESeq2). Małe tabele i rysunki są w repozytorium, pliki BAM i przycięte odczyty nie.
+- `logs/` – logi z uruchomień. Nie wchodzą do repozytorium.
