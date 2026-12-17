@@ -8,7 +8,7 @@
 Repozytorium stanowi dokumentację projektu realizowanego w ramach przedmiotu **Analiza transkryptomu**. Głównym celem projektu jest przeprowadzenie analizy transkryptomu zgodnie z założeniami projektu oraz udokumentowanie kolejnych etapów pracy, skryptów, wyników i wniosków.
 
 ## Artykuł referencyjny / punkt wyjścia
-W projekcie używamy próbki z publikacji dostępnej w bazie PubMed:
+W projekcie używamy próbki z publikacji wskazane przez DOI:
 - [DOI: 10.1016/j.biochi.2023.05.008](https://doi.org/10.1016/j.biochi.2023.05.008)
 
 
