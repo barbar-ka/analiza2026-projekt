@@ -35,9 +35,10 @@
     - **Filtracja jakości:** `SLIDINGWINDOW:4:20` 
     - **Minimalna długość odczytu:** `MINLEN:60`
     - Do dalszej analizy zachowano wyłącznie kompletne pary odczytów (`*_paired.fastq.gz`), odrzucając odczyty niesparowane (`unpaired`).
-- **Porównanie odczytów (przed vs po Trimmomatic)** 
+- **Porównanie odczytów (przed vs po Trimmomatic)**
+ 
 | Próbka | Odczyty przed (Total Sequences) | Odczyty po (Total Sequences) | Zachowane odczyty (Both Surviving) | Adaptery przed (max %) | Adaptery po (max %) |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| --- | --- | --- | --- | --- | --- | --- |
 | SRR23759424_1 | 35014301 | 31305034 | 31305034 (89.41%) | 5.08% | < 0.27% |
 | SRR23759424_2 | 35014301 | 31305034 | 31305034 (89.41%) | 5.28% | < 0.27% |
 | SRR23759431_1 | 31257546 | 26960389 | 26960389 (86.25%) | 8.79% | < 0.44% |
